@@ -55,7 +55,7 @@ This project uses MongoDB as the database and Google Gemini as the AI inference 
 * Integrated AI directly into our backend pipeline
 
 ## Why this matters:
-````Data lives in MongoDB, AI lives in Gemini — connected through our Flask backend```
+Data lives in MongoDB, AI lives in Gemini — connected through our Flask backend.
 
 This allows:
 * Flexible, schema-optional document storage
@@ -175,4 +175,3 @@ Built during a hackathon project focused on AI + data systems.
 * Enhanced iOS UI/UX
 * More advanced personalization
 * Predictive spending models
-````
